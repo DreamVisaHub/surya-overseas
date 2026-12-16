@@ -337,7 +337,7 @@ function IntroSection() {
   return (
     <section ref={ref} className="relative min-h-[120vh] flex items-center overflow-hidden bg-text-navy">
       <motion.div style={{ x }} className="absolute inset-0 w-[150%] h-full opacity-40">
-        <Image src="https://picsum.photos/seed/introbg/1920/1080" alt="Moving Abroad" fill className="object-cover" referrerPolicy="no-referrer" />
+        <Image src="/images/home/intro-bg.jpg" alt="Moving Abroad" fill className="object-cover" />
       </motion.div>
       <div className="relative z-10 max-w-7xl mx-auto px-6 md:px-12 w-full">
         <motion.div 
@@ -819,12 +819,12 @@ function VerticalJourney() {
     {
       title: "Pathway Selection",
       desc: "Strategic guidance choosing the premier universities, career paths, and tailored immigration visa categories for you.",
-      img: "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+      img: "/images/home/pathway-selection.jpg"
     },
     {
       title: "Documentation",
       desc: "Meticulous verification, legal document drafting, and preparation of all required credentials and financial proofs.",
-      img: "https://images.unsplash.com/photo-1450133064473-71024230f91b?q=80&w=1200&auto=format&fit=crop"
+      img: "/images/home/documentation.jpg"
     },
     {
       title: "Application",
@@ -839,7 +839,7 @@ function VerticalJourney() {
     {
       title: "Your New Beginning",
       desc: "Pre-departure briefings, flight arrangements, accommodation assistance, and taking flight towards your global future.",
-      img: "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?q=80&w=1200&auto=format&fit=crop"
+      img: "/images/home/new-beginning.jpg"
     }
   ];
   
